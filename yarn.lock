@@ -317,10 +317,10 @@
   resolved "https://registry.yarnpkg.com/@crystal-creations/animated-checkmark/-/animated-checkmark-4.0.1-beta.2.tgz#3f7d9840f056fc25b19f84d103084a7f77ca1527"
   integrity sha512-ekxrBy4mUawv65dN6fwqRDqzT59QDM9td6LVYIDXSURhAVPQz8QspuhtE0ITyXEa1NABmJTRf2e8E3RYxCOgiw==
 
-"@crystal-creations/pulsating-circle@4.0.1-beta.1":
-  version "4.0.1-beta.1"
-  resolved "https://registry.yarnpkg.com/@crystal-creations/pulsating-circle/-/pulsating-circle-4.0.1-beta.1.tgz#b4d122c8f20e2e53ed3ebda67b69061c33f20ee7"
-  integrity sha512-SiapvxWIMgEIa417eP+CrZCtdGZtp1D7IwgZAUCB/rJz6E7n7dpyL94UQjKBBdJg7FZiV2V18PS50ARJjwnoBQ==
+"@crystal-creations/pulsating-circle@4.0.1-beta.2":
+  version "4.0.1-beta.2"
+  resolved "https://registry.yarnpkg.com/@crystal-creations/pulsating-circle/-/pulsating-circle-4.0.1-beta.2.tgz#314f14583e1189c9adb3a1a668bc392957f0d069"
+  integrity sha512-yomP+FHqrEKkfsQbog/yWyth4iUdFOUICw/K0X88N70YgdXYjsxAtRGD5A9GGo/miDNguV6hSPNQUq5XUcokzA==
 
 "@dual-bundle/import-meta-resolve@^4.2.1":
   version "4.2.1"
