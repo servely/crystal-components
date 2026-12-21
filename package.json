@@ -85,7 +85,7 @@
     "vuetify": "3.13.8"
   },
   "dependencies": {
-    "@crystal-creations/animated-checkmark": "4.0.1-beta.2",
+    "@crystal-creations/animated-checkmark": "4.0.1-beta.3",
     "@crystal-creations/pulsating-circle": "4.0.1-beta.2"
   }
 }
