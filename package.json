@@ -58,7 +58,7 @@
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/kit": "4.7.1",
     "@nuxtjs/i18n": "10.8.0",
-    "@semantic-release/exec": "7.1.0",
+    "@semantic-release/exec": "8.0.1",
     "@semantic-release/git": "11.0.1",
     "@storybook/addon-docs": "10.6.11",
     "@storybook/addon-links": "10.6.11",
