@@ -67,7 +67,7 @@
     "@types/node": "26.6.12",
     "@vitejs/plugin-vue": "6.1.2",
     "chromatic": "18.19.1",
-    "conventional-changelog-conventionalcommits": "10.4.2",
+    "conventional-changelog-conventionalcommits": "10.4.3",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
