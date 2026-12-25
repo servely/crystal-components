@@ -73,7 +73,7 @@
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-storybook": "10.6.11",
     "prettier": "3.10.3",
-    "sass": "1.109.0",
+    "sass": "2.3.0",
     "semantic-release": "26.0.3",
     "storybook": "10.6.11",
     "storybook-i18n": "10.1.2",
