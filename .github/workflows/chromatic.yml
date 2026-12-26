@@ -24,7 +24,7 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         run: yarn install --frozen-lockfile
       - name: Publish to Chromatic
-        uses: chromaui/action@eebcb78905f6b78acdca530daa021bce5502cb90 # v18
+        uses: chromaui/action@b89b03bdfe16d94ac5117dde8d322d02d278d9ff # v19
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           exitOnceUploaded: true
